@@ -24,7 +24,7 @@ elseif($FREQ >= 75){
             echo "Aprovado na recuperação.";
         }
         else{
-            echo "Reprovado, nos vemos ano que vem haha.";
+            echo "Reprovado, nos vemos ano que vem.";
         }
     }
 }
